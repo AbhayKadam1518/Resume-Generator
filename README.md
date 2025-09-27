@@ -91,18 +91,12 @@ Feel free to open issues or submit pull requests. Suggestions:
 * Add multiple template themes and a theme switcher.
 * Add JSON import/export of resume data.
 * Add cloud save (e.g., using localStorage or backend storage).
-
----
-
-## License
-
-This project is provided under the MIT License — see `LICENSE` for details.
-
+  
 ---
 
 ## Author
 
-Your Name — replace with your name/email in the HTML footer.
+Abhay Kadam / abhaykadam1518@gmail.com
 
 ---
 
